@@ -1,16 +1,16 @@
-# TodoApp — Expo + Clerk + Supabase + Redux
+# ClearPath — Expo + Clerk + Supabase + Redux
 
 A mobile-first todo app with category sharing, real-time sync, and per-permission collaboration.
 
 ## Tech Stack
 
-| Layer | Technology |
-|---|---|
-| Framework | Expo (React Native) SDK 54 |
-| Auth | Clerk (`@clerk/clerk-expo`) |
-| Database | Supabase (PostgreSQL) |
-| State | Redux Toolkit |
-| UI | Custom React Native components |
+| Layer     | Technology                     |
+| --------- | ------------------------------ |
+| Framework | Expo (React Native) SDK 54     |
+| Auth      | Clerk (`@clerk/clerk-expo`)    |
+| Database  | Supabase (PostgreSQL)          |
+| State     | Redux Toolkit                  |
+| UI        | Custom React Native components |
 
 ## Project Structure
 
@@ -47,12 +47,15 @@ supabase/
 ## Setup
 
 ### 1. Install dependencies
+
 ```bash
 npm install
 ```
 
 ### 2. Environment variables
+
 Create `.env` in the project root (already gitignored):
+
 ```
 EXPO_PUBLIC_CLERK_PUBLISHABLE_KEY=pk_...
 EXPO_PUBLIC_SUPABASE_URL=https://your-project.supabase.co
@@ -60,11 +63,13 @@ EXPO_PUBLIC_SUPABASE_ANON_KEY=sb_publishable_...
 ```
 
 ### 3. Create Supabase tables
+
 Open your Supabase dashboard → SQL Editor → New query, paste and run `supabase/schema.sql`.
 
 This creates three tables (`todos`, `categories`, `shares`) and disables RLS.
 
 ### 4. Run the app
+
 ```bash
 npm start          # Expo dev server
 npm run ios        # iOS Simulator
@@ -92,6 +97,7 @@ shares       id, owner_uid, owner_email, category, viewer_email_lower, permissio
 ```
 
 > **Existing database?** Run this migration in the Supabase SQL Editor:
+>
 > ```sql
 > alter table todos add column if not exists due_date date;
 > ```

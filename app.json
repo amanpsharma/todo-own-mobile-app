@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "TodoApp",
+    "name": "ClearPath",
     "slug": "my-todo-mobile-app",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -8,11 +8,7 @@
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "scheme": "mytodomobileapp",
-    "platforms": [
-      "ios",
-      "android",
-      "web"
-    ],
+    "platforms": ["ios", "android", "web"],
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
@@ -41,9 +37,6 @@
         "projectId": "your-eas-project-id"
       }
     },
-    "plugins": [
-      "expo-web-browser",
-      "@react-native-community/datetimepicker"
-    ]
+    "plugins": ["expo-web-browser", "@react-native-community/datetimepicker"]
   }
 }
